@@ -1,16 +1,16 @@
 {
   "metadata": {
-    "generated_at_ist": "2026-12-21 17:50:34 IST",
-    "trading_date": "2026-12-21",
+    "generated_at_ist": "2026-12-22 17:56:23 IST",
+    "trading_date": "2026-12-22",
     "source": "NSE_OFFICIAL",
     "status": "VALIDATED"
   },
   "nifty_50": {
-    "advances": 12,
-    "declines": 38,
-    "unchanged": 0,
+    "advances": 15,
+    "declines": 34,
+    "unchanged": 1,
     "total": 50,
-    "advance_ratio_pct": 24.0,
-    "decline_ratio_pct": 76.0
+    "advance_ratio_pct": 30.0,
+    "decline_ratio_pct": 68.0
   }
 }
